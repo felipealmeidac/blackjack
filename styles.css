@@ -68,9 +68,11 @@ body {
 
 /* ------------------------------------------------------------------ seats */
 
+/* Both seats sit centred under the arc, the way a table is laid out. */
 .seat__head {
   display: flex;
   align-items: baseline;
+  justify-content: center;
   gap: .75rem;
   margin-bottom: .5rem;
 }
@@ -91,6 +93,7 @@ body {
 .cards {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: .4rem;
   min-height: var(--card-h);
 }
@@ -98,13 +101,17 @@ body {
 .hands {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: .75rem;
 }
 
 /* ------------------------------------------------------------------ hands */
 
+/* Hugs its cards instead of stretching: one hand should not span the table. */
 .hand {
-  flex: 1 1 12rem;
+  flex: 0 1 auto;
+  min-width: 10.5rem;
+  text-align: center;
   padding: .6rem .7rem .7rem;
   border: 1px solid color-mix(in srgb, var(--print) 16%, transparent);
   border-radius: .3rem;
@@ -304,7 +311,7 @@ body {
 
 @media (max-width: 600px) {
   .hands { flex-direction: column; }
-  .hand { flex: 1 1 auto; }
+  .hand { min-width: 0; }
   :root { --card-w: 2.9rem; --card-h: 4.1rem; }
 }
 
