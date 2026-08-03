@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blackjack 21</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="table">
+
+    <header class="print">
+      <p class="print__line">Blackjack paga 3 para 2 &middot; Seguro paga 2 para 1</p>
+      <p class="print__line">Crupiê para em todos os 17 &middot; Divide até 4 mãos</p>
+    </header>
+
+    <section class="seat" aria-label="Mão do crupiê">
+      <div class="seat__head">
+        <span class="seat__name">Crupiê</span>
+        <span class="seat__total" id="dealer-total"></span>
+      </div>
+      <div class="cards" id="dealer-cards"></div>
+    </section>
+
+    <div class="betline" aria-hidden="true"></div>
+
+    <section class="seat seat--player" aria-label="Suas mãos">
+      <div class="hands" id="player-hands"></div>
+    </section>
+
+    <p class="message" id="message" role="status" aria-live="polite"></p>
+
+    <footer class="rail">
+      <div class="rail__row rail__row--money">
+        <p class="stat">
+          <span class="stat__label">Banca</span>
+          <span class="stat__value" id="bankroll">1000</span>
+        </p>
+        <p class="stat stat--bet">
+          <span class="stat__label">Aposta</span>
+          <span class="stat__value" id="wager">0</span>
+        </p>
+      </div>
+
+      <div class="rail__row rail__row--chips" id="chips">
+        <button class="chip" data-chip="5" type="button">5</button>
+        <button class="chip" data-chip="25" type="button">25</button>
+        <button class="chip" data-chip="100" type="button">100</button>
+        <button class="chip" data-chip="500" type="button">500</button>
+        <button class="chip chip--clear" data-chip="0" type="button">Limpar</button>
+        <button class="btn btn--deal" data-action="bet" type="button">Apostar</button>
+      </div>
+
+      <div class="rail__row rail__row--actions" id="actions">
+        <button class="btn" data-action="hit" type="button">Pedir</button>
+        <button class="btn" data-action="stand" type="button">Parar</button>
+        <button class="btn" data-action="double" type="button">Dobrar</button>
+        <button class="btn" data-action="split" type="button">Dividir</button>
+        <button class="btn" data-action="insurance" type="button">Seguro</button>
+        <button class="btn" data-action="declineInsurance" type="button">Recusar</button>
+        <button class="btn" data-action="surrender" type="button">Desistir</button>
+        <button class="btn btn--restart" data-action="restart" type="button">Recomeçar com 1000</button>
+      </div>
+    </footer>
+
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
