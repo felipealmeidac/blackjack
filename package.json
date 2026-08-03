@@ -1,0 +1,11 @@
+{
+  "name": "jogo2-blackjack",
+  "version": "1.0.0",
+  "description": "Jogo de Blackjack (21) em ES modules puros, sem dependencias",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node --test"
+  }
+}
