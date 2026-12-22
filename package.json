@@ -1,7 +1,8 @@
 {
-  "name": "jogo2-blackjack",
+  "name": "blackjack",
   "version": "1.0.0",
-  "description": "Jogo de Blackjack (21) em ES modules puros, sem dependencias",
+  "description": "Casino-rules Blackjack in plain ES modules, no dependencies",
+  "license": "MIT",
   "type": "module",
   "private": true,
   "scripts": {

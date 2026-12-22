@@ -1,6 +1,8 @@
+# Planning artifacts — never versioned.
+.epic/
+.epico/
+
 node_modules/
-.epic/stories/*/.draft/
-.epic/worktrees/
 *.log
 .DS_Store
 Thumbs.db
